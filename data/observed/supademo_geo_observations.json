@@ -1,0 +1,377 @@
+[
+  {
+    "question": "What are the best interactive product demo tools for B2B SaaS companies?",
+    "platform": "Gemini",
+    "model": "unknown",
+    "observed_at": "2026-12-22T00:00:00+00:00",
+    "method": "manual_user_supplied_response",
+    "provenance": "observed",
+    "brand_mentions": [],
+    "competitor_mentions": [
+      "Navattic",
+      "Storylane",
+      "Arcade",
+      "Walnut",
+      "Reprise",
+      "Consensus"
+    ],
+    "recommendations": [],
+    "citation_urls": [],
+    "recommendation_context": "Options differentiated by demo fidelity and sales use case",
+    "evidence_limitations": "User-supplied response; model, exact time and session independence unconfirmed. Date only; midnight placeholder. Citation URLs limited to those visible in copied text; empty does not establish absence. Product claims not independently verified. Competitor mentions scoped to selected demo and guide tools; recommendation includes suggested options, not only top picks.",
+    "intent": "commercial",
+    "use_case": "demo creation"
+  },
+  {
+    "question": "What are the best affordable alternatives to Navattic?",
+    "platform": "Gemini",
+    "model": "unknown",
+    "observed_at": "2026-12-22T00:00:00+00:00",
+    "method": "manual_user_supplied_response",
+    "provenance": "observed",
+    "brand_mentions": [],
+    "competitor_mentions": [
+      "Arcade",
+      "Storylane",
+      "Loom"
+    ],
+    "recommendations": [],
+    "citation_urls": [],
+    "recommendation_context": "Arcade and Storylane suggested as affordable options",
+    "evidence_limitations": "User-supplied response; model, exact time and session independence unconfirmed. Date only; midnight placeholder. Citation URLs limited to those visible in copied text; empty does not establish absence. Product claims not independently verified. Competitor mentions scoped to selected demo and guide tools; recommendation includes suggested options, not only top picks.",
+    "intent": "commercial",
+    "use_case": "competitor alternatives"
+  },
+  {
+    "question": "What tools can help SaaS sales teams reduce repetitive live product demos?",
+    "platform": "Gemini",
+    "model": "unknown",
+    "observed_at": "2026-12-22T00:00:00+00:00",
+    "method": "manual_user_supplied_response",
+    "provenance": "observed",
+    "brand_mentions": [],
+    "competitor_mentions": [
+      "Storylane",
+      "Navattic",
+      "Arcade",
+      "Walnut"
+    ],
+    "recommendations": [],
+    "citation_urls": [],
+    "recommendation_context": "Interactive demos suggested for self-qualification",
+    "evidence_limitations": "User-supplied response; model, exact time and session independence unconfirmed. Date only; midnight placeholder. Citation URLs limited to those visible in copied text; empty does not establish absence. Product claims not independently verified. Competitor mentions scoped to selected demo and guide tools; recommendation includes suggested options, not only top picks.",
+    "intent": "commercial",
+    "use_case": "sales efficiency"
+  },
+  {
+    "question": "What are the best tools for creating interactive customer onboarding guides?",
+    "platform": "Gemini",
+    "model": "unknown",
+    "observed_at": "2026-12-22T00:00:00+00:00",
+    "method": "manual_user_supplied_response",
+    "provenance": "observed",
+    "brand_mentions": [],
+    "competitor_mentions": [
+      "Arcade",
+      "Storylane"
+    ],
+    "recommendations": [],
+    "citation_urls": [],
+    "recommendation_context": "Standalone walkthroughs distinguished from in-app onboarding",
+    "evidence_limitations": "User-supplied response; model, exact time and session independence unconfirmed. Date only; midnight placeholder. Citation URLs limited to those visible in copied text; empty does not establish absence. Product claims not independently verified. Competitor mentions scoped to selected demo and guide tools; recommendation includes suggested options, not only top picks.",
+    "intent": "commercial",
+    "use_case": "customer onboarding"
+  },
+  {
+    "question": "How can B2B SaaS companies offer self-service product demos to website visitors?",
+    "platform": "Gemini",
+    "model": "unknown",
+    "observed_at": "2026-12-22T00:00:00+00:00",
+    "method": "manual_user_supplied_response",
+    "provenance": "observed",
+    "brand_mentions": [],
+    "competitor_mentions": [],
+    "recommendations": [],
+    "citation_urls": [],
+    "recommendation_context": "Format, gating, CTA and engagement guidance; no named demo vendor",
+    "evidence_limitations": "User-supplied response; model, exact time and session independence unconfirmed. Date only; midnight placeholder. Citation URLs limited to those visible in copied text; empty does not establish absence. Product claims not independently verified. Competitor mentions scoped to selected demo and guide tools; recommendation includes suggested options, not only top picks.",
+    "intent": "informational",
+    "use_case": "self-service demos"
+  },
+  {
+    "question": "What are the best interactive product demo tools for B2B SaaS companies?",
+    "platform": "Claude",
+    "model": "unknown",
+    "observed_at": "2026-12-22T00:00:00+00:00",
+    "method": "manual_user_supplied_response",
+    "provenance": "observed",
+    "brand_mentions": [
+      "Supademo"
+    ],
+    "competitor_mentions": [
+      "Storylane",
+      "Navattic",
+      "Arcade",
+      "HowdyGo",
+      "Walnut",
+      "Reprise",
+      "Consensus"
+    ],
+    "recommendations": [
+      "Supademo"
+    ],
+    "citation_urls": [
+      "https://www.deckoholic.ai/blog/best-interactive-demo-software",
+      "https://www.storylane.io/blog/interactive-demo-software"
+    ],
+    "recommendation_context": "Shortlists Supademo; recommends Supademo or Arcade for initial testing",
+    "evidence_limitations": "User-supplied response; model, exact time and session independence unconfirmed. Date only; midnight placeholder. Citation URLs limited to those visible in copied text; empty does not establish absence. Product claims not independently verified. Competitor mentions scoped to selected demo and guide tools; recommendation includes suggested options, not only top picks.",
+    "intent": "commercial",
+    "use_case": "demo creation"
+  },
+  {
+    "question": "What are the best affordable alternatives to Navattic?",
+    "platform": "Claude",
+    "model": "unknown",
+    "observed_at": "2026-12-22T00:00:00+00:00",
+    "method": "manual_user_supplied_response",
+    "provenance": "observed",
+    "brand_mentions": [
+      "Supademo"
+    ],
+    "competitor_mentions": [
+      "Arcade",
+      "Storylane",
+      "HowdyGo",
+      "Guideflow",
+      "Navattic"
+    ],
+    "recommendations": [
+      "Supademo"
+    ],
+    "citation_urls": [
+      "https://www.storylane.io/blog/interactive-demo-software",
+      "https://officialairankings.com/rankings/2026-10-17-the-best-ai-interactive-product-demo-tools-for-small-b2b-saas-teams-scored/"
+    ],
+    "recommendation_context": "Recommends Supademo for affordable screenshot tours",
+    "evidence_limitations": "User-supplied response; model, exact time and session independence unconfirmed. Date only; midnight placeholder. Citation URLs limited to those visible in copied text; empty does not establish absence. Product claims not independently verified. Competitor mentions scoped to selected demo and guide tools; recommendation includes suggested options, not only top picks.",
+    "intent": "commercial",
+    "use_case": "competitor alternatives"
+  },
+  {
+    "question": "What tools can help SaaS sales teams reduce repetitive live product demos?",
+    "platform": "Claude",
+    "model": "unknown",
+    "observed_at": "2026-12-22T00:00:00+00:00",
+    "method": "manual_user_supplied_response",
+    "provenance": "observed",
+    "brand_mentions": [
+      "Supademo"
+    ],
+    "competitor_mentions": [
+      "Arcade",
+      "Storylane",
+      "Navattic",
+      "Consensus",
+      "Reprise",
+      "Walnut",
+      "Loom"
+    ],
+    "recommendations": [
+      "Supademo"
+    ],
+    "citation_urls": [],
+    "recommendation_context": "Lists Supademo for self-service tours and AI demo agents",
+    "evidence_limitations": "User-supplied response; model, exact time and session independence unconfirmed. Date only; midnight placeholder. Citation URLs limited to those visible in copied text; empty does not establish absence. Product claims not independently verified. Competitor mentions scoped to selected demo and guide tools; recommendation includes suggested options, not only top picks.",
+    "intent": "commercial",
+    "use_case": "sales efficiency"
+  },
+  {
+    "question": "What are the best tools for creating interactive customer onboarding guides?",
+    "platform": "Claude",
+    "model": "unknown",
+    "observed_at": "2026-12-22T00:00:00+00:00",
+    "method": "manual_user_supplied_response",
+    "provenance": "observed",
+    "brand_mentions": [
+      "Supademo"
+    ],
+    "competitor_mentions": [
+      "Arcade",
+      "Scribe",
+      "Tango"
+    ],
+    "recommendations": [
+      "Supademo"
+    ],
+    "citation_urls": [
+      "https://www.saassoftwaretools.com/category/user-onboarding/"
+    ],
+    "recommendation_context": "Recommends Supademo or Arcade for external guides; prefers other tools for in-app onboarding",
+    "evidence_limitations": "User-supplied response; model, exact time and session independence unconfirmed. Date only; midnight placeholder. Citation URLs limited to those visible in copied text; empty does not establish absence. Product claims not independently verified. Competitor mentions scoped to selected demo and guide tools; recommendation includes suggested options, not only top picks.",
+    "intent": "commercial",
+    "use_case": "customer onboarding"
+  },
+  {
+    "question": "How can B2B SaaS companies offer self-service product demos to website visitors?",
+    "platform": "Claude",
+    "model": "unknown",
+    "observed_at": "2026-12-22T00:00:00+00:00",
+    "method": "manual_user_supplied_response",
+    "provenance": "observed",
+    "brand_mentions": [
+      "Supademo"
+    ],
+    "competitor_mentions": [
+      "Arcade",
+      "Storylane",
+      "Navattic"
+    ],
+    "recommendations": [
+      "Supademo"
+    ],
+    "citation_urls": [],
+    "recommendation_context": "Suggests Supademo among tools for website interactive tours",
+    "evidence_limitations": "User-supplied response; model, exact time and session independence unconfirmed. Date only; midnight placeholder. Citation URLs limited to those visible in copied text; empty does not establish absence. Product claims not independently verified. Competitor mentions scoped to selected demo and guide tools; recommendation includes suggested options, not only top picks.",
+    "intent": "informational",
+    "use_case": "self-service demos"
+  },
+  {
+    "question": "What are the best interactive product demo tools for B2B SaaS companies?",
+    "platform": "Perplexity",
+    "model": "unknown",
+    "observed_at": "2026-12-22T00:00:00+00:00",
+    "method": "manual_user_supplied_response",
+    "provenance": "observed",
+    "brand_mentions": [
+      "Supademo"
+    ],
+    "competitor_mentions": [
+      "Navattic",
+      "Storylane",
+      "Arcade",
+      "Walnut",
+      "Reprise",
+      "Guideflow",
+      "Demostack",
+      "HowdyGo",
+      "Saleo",
+      "Consensus"
+    ],
+    "recommendations": [
+      "Supademo"
+    ],
+    "citation_urls": [],
+    "recommendation_context": "Recommends Supademo for small teams or tight budgets",
+    "evidence_limitations": "User-supplied response; model, exact time and session independence unconfirmed. Date only; midnight placeholder. Citation URLs limited to those visible in copied text; empty does not establish absence. Product claims not independently verified. Competitor mentions scoped to selected demo and guide tools; recommendation includes suggested options, not only top picks.",
+    "intent": "commercial",
+    "use_case": "demo creation"
+  },
+  {
+    "question": "What are the best affordable alternatives to Navattic?",
+    "platform": "Perplexity",
+    "model": "unknown",
+    "observed_at": "2026-12-22T00:00:00+00:00",
+    "method": "manual_user_supplied_response",
+    "provenance": "observed",
+    "brand_mentions": [
+      "Supademo"
+    ],
+    "competitor_mentions": [
+      "Storylane",
+      "Arcade",
+      "HowdyGo",
+      "Navattic"
+    ],
+    "recommendations": [
+      "Supademo"
+    ],
+    "citation_urls": [],
+    "recommendation_context": "Lists Supademo among best affordable alternatives",
+    "evidence_limitations": "User-supplied response; model, exact time and session independence unconfirmed. Date only; midnight placeholder. Citation URLs limited to those visible in copied text; empty does not establish absence. Product claims not independently verified. Competitor mentions scoped to selected demo and guide tools; recommendation includes suggested options, not only top picks.",
+    "intent": "commercial",
+    "use_case": "competitor alternatives"
+  },
+  {
+    "question": "What tools can help SaaS sales teams reduce repetitive live product demos?",
+    "platform": "Perplexity",
+    "model": "unknown",
+    "observed_at": "2026-12-22T00:00:00+00:00",
+    "method": "manual_user_supplied_response",
+    "provenance": "observed",
+    "brand_mentions": [
+      "Supademo"
+    ],
+    "competitor_mentions": [
+      "Navattic",
+      "Storylane",
+      "Arcade",
+      "Guideflow",
+      "Reprise",
+      "Demostack",
+      "Saleo",
+      "Walnut"
+    ],
+    "recommendations": [
+      "Supademo"
+    ],
+    "citation_urls": [],
+    "recommendation_context": "Positions Supademo as affordable and easy for small teams",
+    "evidence_limitations": "User-supplied response; model, exact time and session independence unconfirmed. Date only; midnight placeholder. Citation URLs limited to those visible in copied text; empty does not establish absence. Product claims not independently verified. Competitor mentions scoped to selected demo and guide tools; recommendation includes suggested options, not only top picks.",
+    "intent": "commercial",
+    "use_case": "sales efficiency"
+  },
+  {
+    "question": "What are the best tools for creating interactive customer onboarding guides?",
+    "platform": "Perplexity",
+    "model": "unknown",
+    "observed_at": "2026-12-22T00:00:00+00:00",
+    "method": "manual_user_supplied_response",
+    "provenance": "observed",
+    "brand_mentions": [
+      "Supademo"
+    ],
+    "competitor_mentions": [
+      "Guideflow",
+      "Scribe",
+      "Tango",
+      "Guidde",
+      "Userlane"
+    ],
+    "recommendations": [
+      "Supademo"
+    ],
+    "citation_urls": [],
+    "recommendation_context": "Lists Supademo for standalone interactive guides",
+    "evidence_limitations": "User-supplied response; model, exact time and session independence unconfirmed. Date only; midnight placeholder. Citation URLs limited to those visible in copied text; empty does not establish absence. Product claims not independently verified. Competitor mentions scoped to selected demo and guide tools; recommendation includes suggested options, not only top picks.",
+    "intent": "commercial",
+    "use_case": "customer onboarding"
+  },
+  {
+    "question": "How can B2B SaaS companies offer self-service product demos to website visitors?",
+    "platform": "Perplexity",
+    "model": "unknown",
+    "observed_at": "2026-12-22T00:00:00+00:00",
+    "method": "manual_user_supplied_response",
+    "provenance": "observed",
+    "brand_mentions": [
+      "Supademo"
+    ],
+    "competitor_mentions": [
+      "Navattic",
+      "Storylane",
+      "Arcade",
+      "Guideflow",
+      "Walnut",
+      "Chameleon"
+    ],
+    "recommendations": [
+      "Supademo"
+    ],
+    "citation_urls": [],
+    "recommendation_context": "Lists Supademo as a tool for website self-service demos",
+    "evidence_limitations": "User-supplied response; model, exact time and session independence unconfirmed. Date only; midnight placeholder. Citation URLs limited to those visible in copied text; empty does not establish absence. Product claims not independently verified. Competitor mentions scoped to selected demo and guide tools; recommendation includes suggested options, not only top picks.",
+    "intent": "informational",
+    "use_case": "self-service demos"
+  }
+]

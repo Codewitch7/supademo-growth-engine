@@ -1,0 +1,117 @@
+{
+  "evidence_records": 73,
+  "reviewed_sources": 73,
+  "search_opportunities": 20,
+  "content_briefs": 20,
+  "ai_observations": {
+    "observed": 15,
+    "synthetic": 3
+  },
+  "ai_visibility": {
+    "observed": {
+      "sample_size": 15,
+      "brand_mention_rate": 0.6666666666666666,
+      "recommendation_rate": 0.6666666666666666,
+      "competitor_share_of_mentions": 0.8795180722891566,
+      "citation_frequency": 0.2,
+      "query_coverage": 0.0,
+      "by_intent": {
+        "commercial": {
+          "sample_size": 12,
+          "brand_mention_rate": 0.6666666666666666
+        },
+        "informational": {
+          "sample_size": 3,
+          "brand_mention_rate": 0.6666666666666666
+        }
+      },
+      "by_use_case": {
+        "competitor alternatives": {
+          "sample_size": 3,
+          "brand_mention_rate": 0.6666666666666666
+        },
+        "customer onboarding": {
+          "sample_size": 3,
+          "brand_mention_rate": 0.6666666666666666
+        },
+        "demo creation": {
+          "sample_size": 3,
+          "brand_mention_rate": 0.6666666666666666
+        },
+        "sales efficiency": {
+          "sample_size": 3,
+          "brand_mention_rate": 0.6666666666666666
+        },
+        "self-service demos": {
+          "sample_size": 3,
+          "brand_mention_rate": 0.6666666666666666
+        }
+      },
+      "observation_dates": [
+        "2026-12-22T00:00:00+00:00"
+      ],
+      "citation_url_counts": {
+        "https://officialairankings.com/rankings/2026-10-17-the-best-ai-interactive-product-demo-tools-for-small-b2b-saas-teams-scored/": 1,
+        "https://www.deckoholic.ai/blog/best-interactive-demo-software": 1,
+        "https://www.saassoftwaretools.com/category/user-onboarding/": 1,
+        "https://www.storylane.io/blog/interactive-demo-software": 2
+      }
+    },
+    "synthetic": {
+      "sample_size": 3,
+      "brand_mention_rate": 0.3333333333333333,
+      "recommendation_rate": 0.3333333333333333,
+      "competitor_share_of_mentions": 0.6666666666666666,
+      "citation_frequency": 0.6666666666666666,
+      "query_coverage": 0.09090909090909091,
+      "by_intent": {
+        "informational": {
+          "sample_size": 3,
+          "brand_mention_rate": 0.3333333333333333
+        }
+      },
+      "by_use_case": {
+        "demo creation": {
+          "sample_size": 3,
+          "brand_mention_rate": 0.3333333333333333
+        }
+      },
+      "observation_dates": [
+        "2026-12-22T00:00:00+00:00"
+      ],
+      "citation_url_counts": {
+        "https://example.org/synthetic/citation": 2
+      }
+    }
+  },
+  "seo_audits": 3,
+  "aeo_audits": 3,
+  "top_search": [
+    {
+      "question": "How can teams create product demos?",
+      "score_proxy": 78.64,
+      "evidence_count": 24
+    },
+    {
+      "question": "How can teams distribute product demos?",
+      "score_proxy": 73.5,
+      "evidence_count": 1
+    },
+    {
+      "question": "How can teams create product demos?",
+      "score_proxy": 68.06,
+      "evidence_count": 17
+    },
+    {
+      "question": "How do you create polished demos/videos for your SaaS?",
+      "score_proxy": 66.25,
+      "evidence_count": 1
+    },
+    {
+      "question": "What’s everyone using for interactive product demos?",
+      "score_proxy": 66.25,
+      "evidence_count": 1
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,62 @@
+{
+  "evidence_count": 1,
+  "new_evidence": 1,
+  "analyzed": 1,
+  "errors": [
+    "https://marketsplash.com/best-demo-creation-software: unavailable or disallowed by access policy",
+    "https://www.g2.com/compare/navattic-vs-storylane-vs-supademo: unavailable or disallowed by access policy"
+  ],
+  "competitors": [
+    {
+      "name": "Navattic",
+      "research_candidate": true,
+      "evidence_ids": [
+        "798d09eb76e7a8e81fa35c8a221e5cca"
+      ],
+      "source_urls": [
+        "https://hackceleration.com/labs/best/interactive-demos-saas"
+      ],
+      "positioning": [],
+      "pricing": [],
+      "features": [],
+      "differentiators": [],
+      "complaints": [],
+      "switching_triggers": [],
+      "content_opportunities": []
+    },
+    {
+      "name": "Storylane",
+      "research_candidate": true,
+      "evidence_ids": [
+        "798d09eb76e7a8e81fa35c8a221e5cca"
+      ],
+      "source_urls": [
+        "https://hackceleration.com/labs/best/interactive-demos-saas"
+      ],
+      "positioning": [],
+      "pricing": [],
+      "features": [],
+      "differentiators": [],
+      "complaints": [],
+      "switching_triggers": [],
+      "content_opportunities": []
+    },
+    {
+      "name": "Arcade",
+      "research_candidate": true,
+      "evidence_ids": [
+        "798d09eb76e7a8e81fa35c8a221e5cca"
+      ],
+      "source_urls": [
+        "https://hackceleration.com/labs/best/interactive-demos-saas"
+      ],
+      "positioning": [],
+      "pricing": [],
+      "features": [],
+      "differentiators": [],
+      "complaints": [],
+      "switching_triggers": [],
+      "content_opportunities": []
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Module 2 - Content Intelligence Review Queue",
+  "nodes": [
+    {"parameters": {}, "id": "manual-trigger", "name": "Manual Trigger", "type": "n8n-nodes-base.manualTrigger", "typeVersion": 1, "position": [240, 300]},
+    {"parameters": {"executeOnce": true, "command": "python scripts/module_02.py --db data/observed/market_intelligence.db"}, "id": "local-content-pipeline", "name": "Generate local review queue", "type": "n8n-nodes-base.executeCommand", "typeVersion": 1, "position": [500, 300]}
+  ],
+  "connections": {"Manual Trigger": {"main": [[{"node": "Generate local review queue", "type": "main", "index": 0}]]}},
+  "settings": {"executionOrder": "v1"}, "active": false, "pinData": {}, "tags": []
+}

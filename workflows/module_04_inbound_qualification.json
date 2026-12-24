@@ -1,0 +1,183 @@
+{
+  "name": "Inbound qualification and nurture staging",
+  "nodes": [
+    {
+      "id": "manual",
+      "name": "Manual trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        240,
+        300
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "health",
+      "name": "Local API health",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        460,
+        300
+      ],
+      "parameters": {
+        "method": "GET",
+        "url": "http://127.0.0.1:8765/api/health",
+        "options": {
+          "timeout": 10000
+        }
+      }
+    },
+    {
+      "id": "read-0",
+      "name": "Read local data 1",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        680,
+        300
+      ],
+      "parameters": {
+        "method": "GET",
+        "url": "http://127.0.0.1:8765/api/health",
+        "options": {
+          "timeout": 20000
+        }
+      }
+    },
+    {
+      "id": "read-1",
+      "name": "Read local data 2",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        900,
+        300
+      ],
+      "parameters": {
+        "method": "GET",
+        "url": "http://127.0.0.1:8765/api/bootstrap",
+        "options": {
+          "timeout": 20000
+        }
+      }
+    },
+    {
+      "id": "action",
+      "name": "Run local workflow",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 1000,
+      "position": [
+        1120,
+        300
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/api/workflows/inbound",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({idempotency_key: $execution.id}) }}",
+        "options": {
+          "timeout": 30000
+        }
+      }
+    },
+    {
+      "id": "review",
+      "name": "Local review note",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        1340,
+        300
+      ],
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "status",
+              "name": "execution_status",
+              "value": "local_preview_only",
+              "type": "string"
+            },
+            {
+              "id": "note",
+              "name": "review_note",
+              "value": "Lead capture, consent verification, qualification and automatic local enrollment occur in the API. Review leads and unsent outbox before manually calling nurture/advance.",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      }
+    }
+  ],
+  "connections": {
+    "Manual trigger": {
+      "main": [
+        [
+          {
+            "node": "Local API health",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Local API health": {
+      "main": [
+        [
+          {
+            "node": "Read local data 1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read local data 1": {
+      "main": [
+        [
+          {
+            "node": "Read local data 2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read local data 2": {
+      "main": [
+        [
+          {
+            "node": "Run local workflow",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run local workflow": {
+      "main": [
+        [
+          {
+            "node": "Local review note",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "saveExecutionProgress": true
+  },
+  "active": false,
+  "pinData": {},
+  "tags": []
+}
